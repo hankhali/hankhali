@@ -7,7 +7,7 @@ R&D engineer at Tatweer in Abu Dhabi and a 42 Abu Dhabi graduate. At work I buil
 - [Saqr](https://github.com/hankhali/Saqr): catches UAE scam websites (fake Police, TAMM and Salik pages) before people pay. It caught 91% of scam links in testing.
 - [Naseem](https://github.com/hankhali/Naseem): AI cooling planner for a university campus. It cools only the rooms people are in and shows the savings in AED and CO₂.
 - [MangroveEye](https://github.com/hankhali/Mangrove-Eye-): AI monitoring for mangrove forests.
-- [Masar](https://github.com/hankhali/masar-demo): shipment assistant prototype, a rules engine and an LLM behind one policy guard.
+- [Liwa Smart Registration](https://github.com/hankhali/liwa-registration): builds each student a clash-free semester plan that gets them to graduation soonest, then sends it to their advisor for approval (C#, Angular).
 - [ft_transcendence](https://github.com/hankhali/Final_Transcendence_done): Pong website with accounts, tournaments and an AI opponent (TypeScript, Fastify, Docker).
 
 **Tools I use:** TypeScript · Python · C/C++ · Node.js · Docker · NGINX · Epicor ERP
