@@ -8,7 +8,7 @@ R&D engineer in Abu Dhabi and a 42 Abu Dhabi graduate. I build AI tools for Epic
 - [Naseem](https://github.com/hankhali/Naseem): AI cooling planner for a university campus. It cools only the rooms people are in and shows the savings in AED and CO₂.
 - [MangroveEye](https://github.com/hankhali/MangroveEye): AI monitoring for mangrove forests.
 - [Liwa Smart Registration](https://github.com/hankhali/liwa-registration): builds each student a clash-free semester plan that gets them to graduation soonest, then sends it to their advisor for approval (C#, Angular).
-- [ft_transcendence](https://github.com/hankhali/Final_Transcendence_done): Pong website with accounts, tournaments, online multiplayer and an AI opponent (TypeScript, Fastify, Docker).
+- [ft_transcendence](https://github.com/hankhali/ft_transcendence): Pong website with accounts, tournaments, online multiplayer and an AI opponent (TypeScript, Fastify, Docker).
 
 **Tools I use:** TypeScript · Python · C/C++ · Node.js · Docker · NGINX · Epicor ERP
 
